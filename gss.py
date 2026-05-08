@@ -1,9 +1,9 @@
 import cv2
 import numpy as np
-from mediapipe import solutions as mp_solutions
+import mediapipe as mp
 
-mp_holistic = mp_solutions.holistic
-mp_drawing = mp_solutions.drawing_utils
+mp_holistic = mp.solutions.holistic
+mp_drawing = mp.solutions.drawing_utils
 
 def frame_to_skeleton(frame, size=256):
     blank = np.zeros((size, size, 3), dtype=np.uint8)
